@@ -1,0 +1,1 @@
+export { productDescription } from './product';
